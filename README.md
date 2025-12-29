@@ -63,6 +63,21 @@ summary = system.generate_weekly_summary("Week 1")
 system.save_to_spreadsheet("output.xlsx", "Week 1")
 ```
 
+## GUI Usage
+
+The system also includes a graphical user interface for non-technical staff:
+
+```
+python gui.py
+```
+
+The GUI provides:
+- Tabbed interface for different functions
+- Forms for adding customer orders and ingredient definitions
+- Tables for viewing and managing data
+- Menu options for saving/loading Excel files
+- Calculation and summary generation tools
+
 ## Future Enhancements
 
 Potential features that could be added in the future include:
